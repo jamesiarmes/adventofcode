@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug current day (sample.txt)",
+      "program": "${file}",
+      "args": ["${fileDirname}/sample.txt"],
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug current day (input.txt)",
+      "program": "${file}",
+      "args": ["${fileDirname}/input.txt"],
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}

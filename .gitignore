@@ -1,0 +1,5 @@
+.remember
+node_modules/
+
+# Puzzle inputs are personal and AoC asks that they not be shared
+input.txt
