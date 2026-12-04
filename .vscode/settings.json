@@ -1,6 +1,13 @@
 {
   "aoc.folderTemplate": "day${dd}",
   "aoc.language": "javascript",
+  "aoc.languages": {
+    "javascript": {
+      "extension": "js",
+      "run": "node \"${file}\" \"${input}\"",
+      "template": "day##/solution.js"
+    }
+  },
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.codeActionsOnSave": {
